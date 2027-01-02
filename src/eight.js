@@ -1,0 +1,126 @@
+// The Quiet Queen and her eight chairs, and the girl who sleeps at the camp, in three languages. Same shape as after.js; it is put into the words by after().
+export const EIGHT = {
+  en: {
+    words: {
+      boss: { wick: "Wick, the Snuffer", bell: "The Bell Woman" }, fight: { snuff: "Lights out!", echo: "The big bell" },
+      say: { shade: "Somebody was standing there. Now there are only leaves.", cup: "Wick: “Somebody washed her cup. Was that you, child?”", eyes: "Wick: “Your eyes are open. Good. Keep them open.”" },
+    },
+    tales: {
+      who: { m: "The miller", w: "Wick", o: "The Bell Woman", g: "Morrow" },
+      sky: ["Far away, in a white house, eight chairs were put out for them. Nobody has ever seen the face of the one who put them there. People call her the Quiet Queen."],
+      wick: ["wPlease don't light it. When it is light, I can see the chair.", "sWhich chair?", "wMy wife's. A lady told me: where it is dark, nobody is missing.", "sWhat lady?", "wShe sits with her back to us. There are eight chairs in her hall. Mine is the smallest.", "-He cried for a long time. Sora sat down next to him and looked the other way."],
+      root0: ["-Something under the thorns was breathing. Somebody had told it to keep still, and it was trying very hard.", "sThen we have to wake it up. Sorry, whatever you are."],
+      bell0: ["-She does not answer. Her own throat is tied up with a cloth. She rings a bell, and a little boy's voice comes out.", "o“Good evening,” says this one. He doesn't need it any more.", "sGive them back.", "oAnyone with a voice can cry. She cannot bear it when somebody cries."],
+      bell: ["-The bells broke. The voices flew up like birds and went to look for their mouths.", "sMy fox has no voice. Was that you?", "oI gave her the fox's voice. She holds it to her ear when she cannot sleep.", "sWhy a fox?", "oIt sounds like a child laughing. Sometimes she sings to it. Always the same song. She counts to four.", "-Sora knew a song like that. She didn't say so."],
+      knife0: ["-The Long Knife does what he is told. He has never said a word about it.", "sDo you even know who you are doing this for?", "-He turned his head, as if somebody had called him from very far away. Then he lifted the knife."],
+      girl: [
+        ["-The girl does not wake up. She holds a bird made of wood.", "sBreathe in. And out. It's easy. I'll do it with you.", "-Haru was seven, too."],
+        ["-Her breath is as thin as a thread. Every night Sora gives her a little of her own.", "sYou don't have to thank me. Just don't stop."],
+        ["vPar made me a stool. Out of stone. It holds.", "sShe is seven. That is a lot of tomorrows.", "vShe always asks what day it is. I promised her the fair. On Saturday."],
+        ["-Her hands have grown cold.", "sOnce I held somebody too tightly. I don't know the right way to hold somebody.", "-The girl's finger moved. Or perhaps it was the wind."],
+        ["vCarve with me, little witch. It keeps the hands from shaking.", "-They carved until morning. Sora's was meant to be a bird."],
+        ["-She has not moved since yesterday. Varek has stopped counting the days.", "sBehind the kiln there is a house full of jars. One of them is hers.", "vAnd if it is too late?", "sThen I'll be late. But I'm going."],
+        ["gIs it still Saturday?", "vIt's Sunday.", "gThen it's tomorrow! I've never seen one before.", "-Sora went to get firewood. She came back without any, and her eyes were red."]],
+    },
+    potter: {
+      tales: {
+        wick: ["wPlease don't light it. When it is light, I can see the chair.", "pWhat chair?", "wMy wife's. A lady told me: where it is dark, nobody is missing.", "pMy sister is missing. In the dark just as much as in the light. So I leave the lamp on, to show her the way home!", "wThe lady has eight chairs in her hall. Mine is the smallest.", "-He cried for a long time. Par stood beside him and scolded the wind."],
+        found: ["That evening somebody had laid a child down beside the lamp at the camp. She was seven, perhaps. She did not wake up.", "Sora took off her hat and knelt down. “In,” she said. “And out. I'll do it with you.”", "Par put a flat stone under each leg of the bed, so that it would never shake. Then he stood in front of it until morning."],
+        root0: ["-Something under the thorns was breathing. Somebody had told it to keep still, and it was trying very hard.", "pRoots belong in the ground. I'll show you where!"],
+        bell0: ["-She does not answer. Her own throat is tied up with a cloth. She rings a bell, and a little boy's voice comes out.", "o“Good evening,” says this one. He doesn't need it any more.", "pOf course he needs it! Give it back!", "oYou are very loud. She would like yours least of all."],
+        bell: ["-The bells broke. The voices flew up like birds and went to look for their mouths.", "pIs that all of them? The fox still can't bark!", "oI gave her the fox's voice. She holds it to her ear when she cannot sleep.", "pIf she sleeps badly, she deserves it.", "oIt sounds like a child laughing. Sometimes she sings to it. She counts to four.", "-Par wanted to shout something. He could not think of anything to shout."],
+        knife0: ["-The Long Knife does what he is told. He has never said a word about it.", "pI always ask why! And then I stand in the way!"],
+        girl: [
+          ["-The girl does not wake up. She holds a bird made of wood.", "pWho leaves a child lying in the grass? When I find him, he's going to hear from me!", "-He said it very quietly, so that she could sleep."],
+          ["-Every night Sora gives her a little of her own breath.", "pI can't do that. I can only stand here.", "-So he stood there. All night."],
+          ["vPar made me a stool. Out of stone. It holds.", "pOf course it holds!", "vShe always asks what day it is. I promised her the fair. On Saturday.", "pThen she'll go to the fair. I'll see to it."],
+          ["-Her hands have grown cold. Par warmed a stone in the fire and laid it beside her.", "pMy sister's hands were always cold, too. From the wet clay."],
+          ["pI made her a cup. It's crooked.", "vIt has no handle.", "pShe can hold it with both hands. It's warmer that way."],
+          ["-She has not moved since yesterday. Varek has stopped counting the days.", "pThen I'll count! Behind the kiln is a house full of jars. I'm going there, and I'm coming back!"],
+          ["gIs it still Saturday?", "vIt's Sunday.", "gThen it's tomorrow! I've never seen one before.", "pI told you! Didn't I tell you? There's smoke in my eyes. That fire is no good at all."]],
+      },
+    },
+  },
+  tr: {
+    words: {
+      boss: { wick: "Lamba Söndüren Fitil", bell: "Çancı Kadın" }, fight: { snuff: "Işıklar sönsün!", echo: "Büyük çan" },
+      say: { shade: "Orada biri duruyordu. Şimdi yalnızca yapraklar var.", cup: "Fitil: “Biri onun fincanını yıkamış. Sen miydin, çocuğum?”", eyes: "Fitil: “Gözlerin açık. Güzel. Hep açık tut.”" },
+    },
+    tales: {
+      who: { m: "Değirmenci", w: "Fitil", o: "Çancı Kadın", g: "Yarın" },
+      sky: ["Çok uzakta, beyaz bir evde onlar için sekiz sandalye kondu. Sandalyeleri koyanın yüzünü bugüne kadar gören olmadı. Ona Sessiz Kraliçe diyorlar."],
+      wick: ["wNe olur yakma. Işık olunca sandalyeyi görüyorum.", "sHangi sandalyeyi?", "wKarımınkini. Bir hanım bana dedi ki: Karanlıkta kimsenin yeri boş kalmaz.", "sHangi hanım?", "wBize sırtını dönüp oturuyor. Salonunda sekiz sandalye var. En küçüğü benimki.", "-Uzun uzun ağladı. Sora yanına oturdu ve başka yere baktı."],
+      root0: ["-Dikenlerin altında bir şey nefes alıyordu. Biri ona kıpırdama demişti, o da elinden geleni yapıyordu.", "sO zaman uyandırmamız gerek. Her neysen, kusura bakma."],
+      bell0: ["-Cevap vermiyor. Kendi boğazı bir bezle bağlı. Bir çan çalıyor, çan küçük bir oğlanın sesiyle konuşuyor.", "oBu çan “iyi akşamlar” diyor. Çocuğun artık ona ihtiyacı yok.", "sOnları geri ver.", "oSesi olan ağlar. Birinin ağlamasına o dayanamıyor."],
+      bell: ["-Çanlar kırıldı. Sesler kuş gibi havalandı ve sahiplerini aramaya gitti.", "sTilkimin sesi yok. Sen mi aldın?", "oTilkininkini ona verdim. Uyuyamadığı geceler kulağına tutuyor.", "sNeden bir tilki?", "oGülen bir çocuğa benziyor. Bazen ona şarkı söylüyor. Hep aynı şarkı. Dörde kadar sayıyor.", "-Sora böyle bir şarkı biliyordu. Bunu söylemedi."],
+      knife0: ["-Uzun Bıçak ne denirse onu yapar. Bu konuda tek kelime ettiği duyulmamıştır.", "sBunu kimin için yaptığını biliyor musun bari?", "-Sanki çok uzaktan biri seslenmiş gibi başını çevirdi. Sonra bıçağı kaldırdı."],
+      girl: [
+        ["-Kız uyanmıyor. Elinde tahtadan bir kuş var.", "sNefes al. Ver. Kolay. Ben de seninle yapıyorum.", "-Haru da yedi yaşındaydı."],
+        ["-Nefesi iplik gibi ince. Sora her gece ona kendi nefesinden biraz veriyor.", "sTeşekkür etmen gerekmez. Yeter ki bırakma."],
+        ["vPar bana bir tabure yaptı. Taştan. Bu sağlam.", "sYedi yaşında. Çok yarın görmüş.", "vHep günlerden ne olduğunu sorar. Onu panayıra götüreceğime söz verdim. Cumartesi günü."],
+        ["-Elleri soğudu.", "sBir keresinde birini çok sıkı tuttum. İnsan nasıl tutulur, bilmiyorum.", "-Kızın parmağı kıpırdadı. Belki de rüzgârdı."],
+        ["vGel, sen de yont, küçük cadı. İnsanın elleri titremiyor.", "-Sabaha kadar yonttular. Sora'nınki kuş olacaktı."],
+        ["-Dünden beri hiç kıpırdamadı. Varek günleri saymayı bıraktı.", "sFırının arkasında kavanoz dolu bir ev var. Biri onun.", "vYa geç kaldıysak?", "sO zaman geç kalmış olurum. Ama gidiyorum."],
+        ["gHâlâ cumartesi mi?", "vPazar oldu.", "gDemek yarın bu! Hiç görmemiştim.", "-Sora odun toplamaya gitti. Odunsuz döndü, gözleri kıpkırmızıydı."]],
+    },
+    potter: {
+      tales: {
+        wick: ["wNe olur yakma. Işık olunca sandalyeyi görüyorum.", "pNe sandalyesi?", "wKarımınki. Bir hanım bana dedi ki: Karanlıkta kimsenin yeri boş kalmaz.", "pBenim kız kardeşim kayıp. Işıkta da kayıp, karanlıkta da. O yüzden lambayı açık bırakıyorum, yolu bulsun diye!", "wHanımın salonunda sekiz sandalye var. En küçüğü benimki.", "-Uzun uzun ağladı. Par yanında durup rüzgâra söylendi."],
+        found: ["O akşam biri, kamptaki lambanın yanına bir çocuk bırakmıştı. Yedi yaşında ya var ya yoktu. Uyanmıyordu.", "Sora şapkasını çıkarıp diz çöktü. “Al,” dedi. “Ver. Ben de seninle yapıyorum.”", "Par, yatak hiç sallanmasın diye her ayağının altına yassı bir taş koydu. Sonra sabaha kadar önünde durdu."],
+        root0: ["-Dikenlerin altında bir şey nefes alıyordu. Biri ona kıpırdama demişti, o da elinden geleni yapıyordu.", "pKökün yeri toprağın altıdır. Gel, göstereyim!"],
+        bell0: ["-Cevap vermiyor. Kendi boğazı bir bezle bağlı. Bir çan çalıyor, çan küçük bir oğlanın sesiyle konuşuyor.", "oBu çan “iyi akşamlar” diyor. Çocuğun artık ona ihtiyacı yok.", "pOlmaz olur mu! Geri ver onu!", "oÇok gürültücüsün. En az senin sesini sever."],
+        bell: ["-Çanlar kırıldı. Sesler kuş gibi havalandı ve sahiplerini aramaya gitti.", "pHepsi bu mu? Tilki hâlâ havlayamıyor!", "oTilkininkini ona verdim. Uyuyamadığı geceler kulağına tutuyor.", "pUyuyamıyorsa hak etmiştir.", "oGülen bir çocuğa benziyor. Bazen ona şarkı söylüyor. Dörde kadar sayıyor.", "-Par bağıracaktı. Bağıracak bir şey bulamadı."],
+        knife0: ["-Uzun Bıçak ne denirse onu yapar. Bu konuda tek kelime ettiği duyulmamıştır.", "pBen hep sorarım! Sonra da yolun ortasında dururum!"],
+        girl: [
+          ["-Kız uyanmıyor. Elinde tahtadan bir kuş var.", "pÇocuk çimenin üstüne bırakılır mı? Kim yaptıysa bulunca ona iki çift lafım var!", "-Bunu çok alçak sesle söyledi, kız uyuyabilsin diye."],
+          ["-Sora her gece ona kendi nefesinden biraz veriyor.", "pBen bunu yapamam. Ben yalnızca burada durabilirim.", "-O da durdu. Bütün gece."],
+          ["vPar bana bir tabure yaptı. Taştan. Bu sağlam.", "pTabii sağlam!", "vHep günlerden ne olduğunu sorar. Onu panayıra götüreceğime söz verdim. Cumartesi günü.", "pO zaman panayıra gidecek. Ben öyle diyorum."],
+          ["-Elleri soğudu. Par ateşe bir taş koydu, ısınınca kızın yanına bıraktı.", "pKız kardeşimin elleri de hep soğuktu. Islak kilden."],
+          ["pOna bir bardak yaptım. Biraz yamuk.", "vKulpu yok.", "pİki eliyle tutar. Öylesi daha sıcak."],
+          ["-Dünden beri hiç kıpırdamadı. Varek günleri saymayı bıraktı.", "pO zaman ben sayarım! Fırının arkasında kavanoz dolu bir ev var. Oraya gidiyorum, geri de geleceğim!"],
+          ["gHâlâ cumartesi mi?", "vPazar oldu.", "gDemek yarın bu! Hiç görmemiştim.", "pDemedim mi? Ben demedim mi? Gözüme duman kaçtı. Bu ateş de hiç iyi yanmıyor."]],
+      },
+    },
+  },
+  ja: {
+    words: {
+      boss: { wick: "灯消しのウィック", bell: "鐘の女" }, fight: { snuff: "あかりを消せ！", echo: "大きな鐘" },
+      say: { shade: "だれかが立っていた。今は、葉っぱだけ。", cup: "ウィック「だれかが、妻のカップを、あらってくれた。きみかい。」", eyes: "ウィック「目が、あいているね。それでいい。とじないように。」" },
+    },
+    tales: {
+      who: { m: "粉ひきのおじいさん", w: "ウィック", o: "鐘の女", g: "アス" },
+      sky: ["遠くの白い家に、その者たちのための椅子が八つ、ならべられました。ならべた人の顔を見た者は、ひとりもいません。人はその人を、静かな女王とよびます。"],
+      wick: ["wたのむ、つけないでくれ。明るいと、椅子が見えてしまう。", "sどの椅子？", "w女房の椅子だ。ある奥方が言った。暗ければ、だれもいなくなったことにならない、と。", "sどんな人？", "wいつも背中を向けてすわっている。広間に椅子が八つあって、おれのがいちばん小さい。", "-ウィックは長いこと泣きました。ソラはとなりにすわって、よそを見ていました。"],
+      root0: ["-いばらの下で、なにかが息をしていました。動かないで、とだれかに言われて、いっしょうけんめい、がまんしているのです。", "sじゃあ、起こしてあげないと。ごめんね、だれだか知らないけど。"],
+      bell0: ["-女は答えません。自分ののどは、布でしばってあります。鐘をひとつ鳴らすと、小さな男の子の声がしました。", "oこの鐘は「こんばんは」と言うの。あの子には、もういらないものよ。", "s返して。", "o声があると、泣くでしょう。あの方は、だれかが泣くのにたえられないの。"],
+      bell: ["-鐘がわれました。声は鳥のように飛びたって、自分の口をさがしに行きました。", "sうちのキツネは、声が出ないの。あなたがとったの？", "oキツネの声は、あの方にさしあげたわ。眠れない夜に、耳にあてているの。", "sどうして、キツネなの。", "o子どもの笑い声に似ているから。ときどき、歌ってあげているわ。いつも同じ歌。四つまで数えるの。", "-ソラは、そんな歌を知っていました。でも、言いませんでした。"],
+      knife0: ["-長いナイフは、言われたとおりにします。それについて、ひとことも言ったことがありません。", "sだれのためにやっているのか、それだけでも知ってる？", "-ずっと遠くからよばれたように、男は首をまわしました。それから、ナイフをかまえました。"],
+      girl: [
+        ["-女の子は目をさましません。木の鳥を、にぎっています。", "sすって。はいて。かんたんだよ。わたしも、いっしょにやるから。", "-ハルも、七つでした。"],
+        ["-息は、糸のように細い。ソラは毎晩、自分の息を少しだけ分けています。", "sお礼はいらないよ。やめないでいてくれたら、それでいい。"],
+        ["vパルが、椅子を作ってくれた。石だ。これは、こわれない。", "sもう七つでしょう。明日を、たくさん見てきた。", "vいつも、今日は何曜日かと聞く。祭りにつれていくと、約束した。土曜日に。"],
+        ["-手が、つめたくなってきました。", "sまえに、だれかを強くにぎりすぎたことがあるの。どうにぎればいいのか、わからない。", "-女の子の指が、動きました。風だったのかもしれません。"],
+        ["vいっしょに彫れ、小さな魔女。手がふるえなくなる。", "-ふたりは朝まで彫りました。ソラのは、鳥になるはずでした。"],
+        ["-きのうから、少しも動きません。ヴァレクは、日を数えるのをやめました。", "s窯のむこうに、びんだらけの家があるの。ひとつは、この子のだよ。", "v間に合わなかったら。", "sそのときは、おそかったってこと。でも、行く。"],
+        ["gまだ、土曜日？", "v日曜日だ。", "gじゃあ、これが明日なんだ！はじめて見た。", "-ソラは、たきぎをとりに行きました。手ぶらで帰ってきて、目が赤くなっていました。"]],
+    },
+    potter: {
+      tales: {
+        wick: ["wたのむ、つけないでくれ。明るいと、椅子が見えてしまう。", "p何の椅子だ。", "w女房の椅子だ。ある奥方が言った。暗ければ、だれもいなくなったことにならない、と。", "pおれの妹はいない。明るくても暗くても、いない。だから、あかりをつけておくんだ。帰り道がわかるように！", "w奥方の広間には椅子が八つある。おれのがいちばん小さい。", "-ウィックは長いこと泣きました。パルはとなりに立って、風に文句を言っていました。"],
+        found: ["その晩、キャンプのランプのそばに、だれかが子どもを寝かせていきました。七つくらいの女の子です。目をさましません。", "ソラはぼうしをぬいで、ひざをつきました。「すって。はいて。わたしも、いっしょにやるから。」", "彼は、ベッドがゆれないように、足の下に平たい石をひとつずつ入れました。それから朝まで、その前に立っていました。"],
+        root0: ["-いばらの下で、なにかが息をしていました。動かないで、とだれかに言われて、いっしょうけんめい、がまんしているのです。", "p根っこは土の中にいるもんだ。場所を教えてやる！"],
+        bell0: ["-女は答えません。自分ののどは、布でしばってあります。鐘をひとつ鳴らすと、小さな男の子の声がしました。", "oこの鐘は「こんばんは」と言うの。あの子には、もういらないものよ。", "pいるに決まってるだろう！返せ！", "oうるさい人。あの方は、あなたの声がいちばんおきらいでしょうね。"],
+        bell: ["-鐘がわれました。声は鳥のように飛びたって、自分の口をさがしに行きました。", "pこれでぜんぶか？キツネが、まだほえないぞ！", "oキツネの声は、あの方にさしあげたわ。眠れない夜に、耳にあてているの。", "p眠れないのは、自分のせいだ。", "o子どもの笑い声に似ているから。ときどき、歌ってあげているわ。四つまで数えるの。", "-彼は、どなろうとしました。どなる言葉が、見つかりませんでした。"],
+        knife0: ["-長いナイフは、言われたとおりにします。それについて、ひとことも言ったことがありません。", "pおれは、いつも聞く！それから、道のまんなかに立つ！"],
+        girl: [
+          ["-女の子は目をさましません。木の鳥を、にぎっています。", "p子どもを草の上に置いていくやつがあるか！見つけたら、ただじゃおかない！", "-眠れるように、とても小さな声で言いました。"],
+          ["-ソラは毎晩、自分の息を少しだけ分けています。", "pおれには、できない。ここに立つことしか、できない。", "-だから、立っていました。ひと晩じゅう。"],
+          ["vパルが、椅子を作ってくれた。石だ。これは、こわれない。", "pあたりまえだ！", "vいつも、今日は何曜日かと聞く。祭りにつれていくと、約束した。土曜日に。", "pなら、この子は祭りに行く。おれが決めた。"],
+          ["-手が、つめたくなってきました。彼は石を火であたためて、そばに置きました。", "p妹の手も、いつもつめたかった。ぬれた土のせいだ。"],
+          ["p湯のみを作った。少し、まがってる。", "v取っ手がないな。", "p両手で持てばいい。そのほうが、あったかい。"],
+          ["-きのうから、少しも動きません。ヴァレクは、日を数えるのをやめました。", "pなら、おれが数える！窯のむこうに、びんだらけの家がある。行って、帰ってくる！"],
+          ["gまだ、土曜日？", "v日曜日だ。", "gじゃあ、これが明日なんだ！はじめて見た。", "pほら見ろ！言っただろう！けむりが目に入った。この火は、まったくだめだな。"]],
+      },
+    },
+  },
+};
